@@ -11,6 +11,7 @@ Deep learning algorithms would probably be the perfect tools for this, but I lac
 
 ## Trust
   * scan candidate's bio for positive (increase score) or negative (decrease score) keywords
+    * "médecine", "médecin", "MG", "Med gé", "généraliste"... ok it's boring let's do it for real in Python with tweepy API... 
   * Ask a close ended question to candidate in a DM. Answer is yes or no.
 
 ## WOT: Web of trust
@@ -24,7 +25,8 @@ Deep learning algorithms would probably be the perfect tools for this, but I lac
   * URLs linking to PubMed
   * medical terms
   * 
-## screen name & user
-
+## screen name & @username
+  * contains "Dr" (French for MD), "doc" or "MD"
+  * 
 ## References
 [Twitter glossary](https://support.twitter.com/articles/166337#)
