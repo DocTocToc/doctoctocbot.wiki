@@ -9,6 +9,11 @@ I propose a scoring system to select MDs automatically among followers and add t
 
 Deep learning algorithms would probably be the perfect tools for this, but I lack the time and expertise to build them.
 
+## General rules not linked to MDity
+
+  * don't add user with 0 status
+  * don't add user with default pic
+
 ## Trust
   * scan candidate's bio for positive (increase score) or negative (decrease score) keywords
     * "médecine", "médecin", "MG", "Med gé", "généraliste"... ok it's boring let's do it for real in Python with tweepy API... 
