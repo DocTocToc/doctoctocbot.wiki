@@ -1,16 +1,17 @@
 Welcome to the doctoctocbot wiki!
 
-DocTocTocBot rule: I retweet tweets containing the hashtag #doctoctoc sent by MDs who are following me.
+## DocTocTocBot rule
 
-Workflow:
+I retweet tweets containing the hashtag #doctoctoc sent by MDs who didn't block me
 
-1. Determine if a follower is a MD, add this user in the MD list
-2. search for #doctoctoc and RT if user is in the MD list AND the followers list.
+## Workflow
 
-We update the followers list periodically.
+1. Search for #doctoctoc statuses
+2. Determine if author of status is a MD (already in whitelist, or determine MDity & add to whitelist)
+3. If author is MD and not in the stop list RT
 
-To kickstart the bot I followed the first 100 MD manually and the white list was the friends list. The future MD list should be kept "secret" to avoid basic spam and abuse and to respect the discretion of MDs who do not wish to be too easily tagged as such.
+To kickstart the bot I followed the first 100 MD manually and the white list was the friends list. The future MD list is kept "secret" to avoid basic spam and abuse and to respect the discretion of MDs who do not wish to be too easily tagged as such. For now it is a private Twitter list called "docs": that's convenient to add users to docs manually while I develop the MDity algorithms.
 
 [[How to tell if a twitto is a MD or not|MD Or Not MD]]
 
-Future: if RT count per 24 hours exceeds 2400, we will need a new strategy based on a full fledged Twitter app.
+Future: if RT count per 24 hours exceeds 2400 (highly unlikely in the near future), we will need a new strategy based on a full fledged Twitter app.
