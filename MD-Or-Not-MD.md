@@ -33,5 +33,8 @@ Deep learning algorithms would probably be the perfect tools for this, but I lac
 ## screen name & @username
   * contains "Dr" (French for MD), "doc" or "MD"
   * 
+## peer review
+Newcomers without a vast medical social network could be peer reviewed: the bot can track their replies to #doctoctoc status and check if they got likes. Likes, particularly ones from the docs list, would play in the favor to join the list. We could clearly state that inclusion in the list for newcomers depend on their peer reviewed participation in the network.
+
 ## References
 [Twitter glossary](https://support.twitter.com/articles/166337#)
