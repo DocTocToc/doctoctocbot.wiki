@@ -18,3 +18,6 @@
 ```
 * 'metadata' should correspond to database field name
 * 'text' should correspond to language label
+
+## Participation
+* allow mods to leave definitively or for a given duration (break, holiday, etc)
