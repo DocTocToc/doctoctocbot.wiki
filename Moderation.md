@@ -21,3 +21,6 @@
 
 ## Participation
 * allow mods to leave definitively or for a given duration (break, holiday, etc)
+
+## bot rules
+* bot could follow back new followers by dispatching to a followback queue with random delay (0-30 s) and send a welcome DM with a link to bot rules
