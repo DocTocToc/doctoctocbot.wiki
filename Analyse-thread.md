@@ -8,4 +8,5 @@ If the root of the thread contains the hashtag but no question mark:
 ## "is a reply" Starting from status with non-empty in_reply_to_status_id, analyse ancestors
 * query oath API for status id (value of "in_reply_to_status_id")
 * if status is written by author of start tweet, repeat until in_reply_to_status_id is empty: this is the root
+* if status not written by author: stop
 * RT root
