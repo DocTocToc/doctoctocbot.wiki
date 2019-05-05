@@ -7,3 +7,7 @@ Tested on Debian 10 Buster & Ubuntu 18.04
 * python3-dev and/or python-dev
 * libssl-dev
 * swig 3.0
+
+
+### tkinter (dependency of matplotlib)
+* python3-tk 
