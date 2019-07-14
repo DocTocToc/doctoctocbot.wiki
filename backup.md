@@ -11,4 +11,10 @@
 
 For security reasons, do not use authorized_keys file inside the backup user's home. Use a centralized file.
 ```
-```$user@backup-host:~$ mkdir -p /etc/ssh/authorized_keys```
+root@production-host:~$ 
+user@backup-host:~$ mkdir -p /etc/ssh/authorized_keys
+```
+
+Copy/paste the public key  into /etc/ssh/authorized_keys
+
+In /etc/ssh/sshd_config, add /etc/ssh/authorized_keys to AuthorizedKeyFiles list.
