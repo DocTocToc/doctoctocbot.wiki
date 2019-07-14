@@ -1,5 +1,5 @@
 ## variables
- * $BACKUPUSER
+ * $BACKUP-USER
  * backup-host
  * production-host
 
@@ -19,5 +19,16 @@ Copy/paste the public key  into /etc/ssh/authorized_keys
 
 In /etc/ssh/sshd_config:
 
-* uncomment the line starting by #AuthorizedKeyFiles
-* add /etc/ssh/authorized_keys to AuthorizedKeyFiles list.
+* make sure this line is present: ```Subsystem       sftp    internal-sftp```
+
+```
+Match User $BACKUP-USER
+    AuthorizedKeysFile /etc/ssh/authorized_keys
+    ChrootDirectory /var/sftp/
+    ForceCommand internal-sftp
+    AuthorizedKeysFile /etc/ssh/authorized_keys
+    PermitTunnel no
+    AllowAgentForwarding no
+    X11Forwarding no
+    AllowTcpForwarding no
+```
