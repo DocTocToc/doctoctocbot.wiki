@@ -43,7 +43,6 @@ In /etc/ssh/sshd_config:
 * add this at the end of the file:
 ```
 Match User $BACKUP-USER
-    AuthorizedKeysFile /etc/ssh/authorized_keys
     ChrootDirectory /var/sftp/
     ForceCommand internal-sftp
     AuthorizedKeysFile /etc/ssh/authorized_keys
