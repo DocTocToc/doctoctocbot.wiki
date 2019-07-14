@@ -61,3 +61,6 @@ Connection to backup-host closed.
 Try so sftp into the $BACKUP-USER account from your production host.
 ```
 root@backup-host:~$ sftp $BACKUP-USER@backup-host
+Connected to backup-host.
+sftp> 
+```
