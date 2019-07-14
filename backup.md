@@ -17,4 +17,7 @@ user@backup-host:~$ mkdir -p /etc/ssh/authorized_keys
 
 Copy/paste the public key  into /etc/ssh/authorized_keys
 
-In /etc/ssh/sshd_config, add /etc/ssh/authorized_keys to AuthorizedKeyFiles list.
+In /etc/ssh/sshd_config:
+
+* uncomment the line starting by #AuthorizedKeyFiles
+* add /etc/ssh/authorized_keys to AuthorizedKeyFiles list.
