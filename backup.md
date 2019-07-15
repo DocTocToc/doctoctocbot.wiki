@@ -87,3 +87,17 @@ DUPL_PARAMS="$DUPL_PARAMS--full-if-older-than $MAX_FULLBKP_AGE"
 VERBOSITY=warning
 ARCH_DIR=/var/cache/duplicity/duply_main/
 ```
+
+## Running scheduled backups
+
+Create file /etc/cron.daily/duply with the following contents:
+
+```
+#!/bin/bash
+duply main purge --force > /tmp/duply.out
+duply main purgeIncr --force >> /tmp/duply.out
+duply main backup >> /tmp/duply.out
+```
+Make the file executable:
+
+```chmod 755/etc/cron.daily/duply```
