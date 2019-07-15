@@ -88,6 +88,16 @@ VERBOSITY=warning
 ARCH_DIR=/var/cache/duplicity/duply_main/
 ```
 
+Create pre file, a script that will be run before conf.
+
+```touch /etc/duply/main/pre```
+
+Contents of pre:
+```
+#!/bin/bash
+su - postgres -c 'pg_dumpall --file=/var/backups/postgresql.dump'
+```
+
 ## Running scheduled backups
 
 Create file /etc/cron.daily/duply with the following contents:
