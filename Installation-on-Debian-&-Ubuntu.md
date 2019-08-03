@@ -1,5 +1,8 @@
 Tested on Debian 10 Buster & Ubuntu 18.04
 
+## Ansible (pip)
+* python-setuptools
+
 ## pip packages with required deb packages
 ### M2Crypto
 
