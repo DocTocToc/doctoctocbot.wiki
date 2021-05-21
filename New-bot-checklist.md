@@ -7,6 +7,10 @@
 
 Create the new #hashtag(s) in table conversation__Hashtag: "myhashtag1", "myhashtag2"
 
+## account
+
+Create a new account in bot__Account table, select the appropriate hashtags: "myhashtag1", "myhashtag2"
+
 ## Django Sites
 * Add a Site object in sites__Site table, write down the pk (id) of the new Site object
 * add this pk number to the .env file:
